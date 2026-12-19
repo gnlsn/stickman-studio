@@ -1,0 +1,10 @@
+output/
+audio/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.mp3
+.env
+.DS_Store
+Thumbs.db

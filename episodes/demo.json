@@ -1,0 +1,120 @@
+{
+  "title": "Zero-Dollar 3D Studio Demo",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+10%",
+  "end_card": {
+    "title": "STICKMAN STUDIO",
+    "subtitle": "Built for $0. No Blender. No excuses.",
+    "handle": "@0xstickman",
+    "duration": 2.6,
+    "accent_rgb": [16, 185, 129]
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "image": "scenes/s1.jpg",
+      "text": "You do not need Blender or a two hundred dollar subscription to ship viral shorts.",
+      "captions": [
+        [0.0, 0.45, "No Blender needed."],
+        [0.45, 1.0, "No $200/mo plan."]
+      ],
+      "accent": "#10B981",
+      "focal": [0.5, 0.5],
+      "focal_vertical": [0.5, 0.48],
+      "zoom": [1.02, 1.11],
+      "pan": [[-0.012, 0.0], [0.012, -0.008]],
+      "pad_after": 0.18,
+      "corner_pill": {
+        "text": "STICKMAN STUDIO  •  DEMO",
+        "outline": "#10B981",
+        "text_color": "#6EE7B7"
+      },
+      "badge": {
+        "title": "$0 TOTAL",
+        "sub": "OPEN SOURCE",
+        "pos": [0.82, 0.20],
+        "pos_vertical": [0.50, 0.22],
+        "bg": [16, 185, 129, 240],
+        "border": "#064E3B",
+        "delay": 0.12
+      },
+      "sfx": [
+        { "name": "cash_ding", "at": 0.28, "amp": 0.10 }
+      ]
+    },
+    {
+      "id": "s2",
+      "image": "scenes/s2.jpg",
+      "text": "Other kits bury you in dependencies, heavy GPUs, and broken API keys.",
+      "captions": [
+        [0.0, 0.52, "Heavy setups break."],
+        [0.52, 1.0, "Zero API keys here."]
+      ],
+      "accent": "#EF4444",
+      "focal": [0.5, 0.5],
+      "focal_vertical": [0.5, 0.48],
+      "zoom": [1.03, 1.12],
+      "pan": [[0.012, 0.008], [-0.012, -0.008]],
+      "punch_at": 0.9,
+      "punch_factor": 1.10,
+      "pad_after": 0.20,
+      "badge": {
+        "title": "0 GPUS",
+        "sub": "NO BLOAT",
+        "pos": [0.18, 0.19],
+        "pos_vertical": [0.50, 0.22],
+        "bg": [220, 38, 38, 240],
+        "border": "#450A0A",
+        "delay": 0.10,
+        "shake": true
+      },
+      "sfx": [
+        { "name": "crash", "at": 0.20, "amp": 0.12 }
+      ]
+    },
+    {
+      "id": "s3",
+      "image": "scenes/s3.jpg",
+      "text": "Drop four clean images, run one command, and render both landscape and vertical.",
+      "captions": [
+        [0.0, 0.48, "One single command."],
+        [0.48, 1.0, "16:9 AND 9:16."]
+      ],
+      "accent": "#10B981",
+      "focal": [0.5, 0.5],
+      "focal_vertical": [0.5, 0.48],
+      "zoom": [1.02, 1.09],
+      "pan": [[0.010, -0.004], [-0.010, 0.008]],
+      "click_target": [0.5, 0.65],
+      "pad_after": 0.24,
+      "sfx": [
+        { "name": "key_click", "at": 0.95, "amp": 0.22 },
+        { "name": "key_click", "at": 1.95, "amp": 0.20 }
+      ]
+    },
+    {
+      "id": "s4",
+      "image": "scenes/s4.jpg",
+      "text": "Built to be accessible for everyone. Fork it and ship your first episode today.",
+      "captions": [
+        [0.0, 0.50, "Built for everyone."],
+        [0.50, 1.0, "Ship Episode 1."]
+      ],
+      "accent": "#F59E0B",
+      "focal": [0.5, 0.5],
+      "focal_vertical": [0.5, 0.46],
+      "zoom": [1.02, 1.09],
+      "pan": [[-0.008, 0.0], [0.010, -0.006]],
+      "pad_after": 0.30,
+      "corner_pill": {
+        "text": "ACCESSIBILITY FIRST  •  $0",
+        "outline": [245, 158, 11],
+        "text_color": [253, 224, 71],
+        "delay": 0.40
+      },
+      "sfx": [
+        { "name": "chime", "at": 0.30, "amp": 0.085 }
+      ]
+    }
+  ]
+}
