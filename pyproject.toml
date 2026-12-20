@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stickman-studio"
+version = "0.2.0"
+description = "$0 3D animated short video studio (16:9 & 9:16) with free edge-tts, procedural Python SFX, LilitaOne captions, and AI agent SKILL.md."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "GunaL Sen (@0xstickman)" }
+]
+dependencies = [
+    "pillow>=10.0.0",
+    "edge-tts>=6.1.0",
+    "imageio-ffmpeg>=0.5.1",
+]
+keywords = [
+    "video",
+    "animation",
+    "shorts",
+    "tiktok",
+    "reels",
+    "tts",
+    "ffmpeg",
+    "accessibility",
+    "ai-agents",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+stickman-studio = "make_episode:main"
+
+[project.urls]
+Homepage = "https://github.com/gnlsn/stickman-studio"
+Issues = "https://github.com/gnlsn/stickman-studio/issues"
+
+[tool.setuptools]
+py-modules = ["make_episode", "studio_kit", "sfx_engine"]

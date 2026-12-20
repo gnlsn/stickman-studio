@@ -1,0 +1,3 @@
+include LICENSE README.md SKILL.md STORY_TEMPLATE.md requirements.txt
+recursive-include assets/fonts *
+recursive-include episodes *.json

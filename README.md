@@ -22,11 +22,14 @@ Most stickman video kits rely on either heavy local 3D suites (Blender 4.2+, hug
 
 ## Quickstart (3 Steps)
 
-### 1. Install dependencies
+### 1. Install dependencies (or editable package)
 
 ```bash
-pip install -r requirements.txt
+pip install -e .
+# or: pip install -r requirements.txt
 ```
+
+Once installed via `pip install -e .`, you can invoke either `stickman-studio` or `python make_episode.py`.
 
 ### 2. Test immediately with built-in previews (no images or network needed)
 
@@ -92,6 +95,19 @@ Each scene in `episodes/*.json` supports:
 - `click_target`: optional `[x, y]` normalized coordinates for animated `CLICK!` rings
 - `corner_pill`: top-left badge with auto-fit width
 - `badge`: animated pop badge with optional `"shake": true`
+
+## Running Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Companion Open-Source Projects
+
+Part of the **Real StickMan (`@0xstickman`)** accessibility suite:
+
+- [`onekey-cli`](https://github.com/gnlsn/onekey-cli): Zero-dependency, single-key accessibility layer for AI coding agents (Claude Code, OpenAI Codex) and terminals.
+- [`a11y-stick-mcp`](https://github.com/gnlsn/a11y-stick-mcp): Zero-dependency MCP server & CLI that audits web apps for keyboard-only, single-switch, and mouth-stick accessibility (WCAG 2.2).
 
 ## Story & Attribution
 
